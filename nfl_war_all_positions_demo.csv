@@ -1,0 +1,32 @@
+Name,Position,Level,WAR,Unit,Category
+Josh Allen,QB,Elite,14.123869842020746,Offense,Skill
+Derek Carr,QB,Average,0.7765273907060768,Offense,Skill
+Backup QB,QB,Poor,-7.912867049451714,Offense,Skill
+CMC,RB,Elite,3.5259957044364936,Offense,Skill
+Average RB,RB,Average,1.8007308821114782,Offense,Skill
+Backup RB,RB,Poor,-0.08800097366114999,Offense,Skill
+Cooper Kupp,WR,Elite,1.9948184215773086,Offense,Skill
+WR2,WR,Average,0.40933225320882766,Offense,Skill
+Practice Squad WR,WR,Poor,-0.4726994832689327,Offense,Skill
+Trent Williams,LT,Elite,0.18007543520309435,Offense,Line
+Joel Bitonio,LG,Average,-8.933015319148934,Offense,Line
+Jason Kelce,C,Average,-7.838860348162475,Offense,Line
+Guard Player,RG,Average,-3.3419072340425537,Offense,Line
+RT Player,RT,Average,-1.6487195357833657,Offense,Line
+T.J. Watt,EDGE,Elite,18.144455705996133,Defense,Front
+Average EDGE,EDGE,Average,-4.090030174081242,Defense,Front
+Backup EDGE,EDGE,Poor,-3.0750862669245644,Defense,Front
+Aaron Donald,DT,Elite,0.48843326885880073,Defense,Front
+Average DT,DT,Average,0.8747698259187621,Defense,Front
+Micah Parsons,LB,Elite,0.8539729206963249,Defense,Second Level
+Average LB,LB,Average,0.2569825918762089,Defense,Second Level
+Jalen Ramsey,CB,Elite,5.5459383558862285,Defense,Secondary
+Average CB,CB,Average,0.3215435827815533,Defense,Secondary
+Backup CB,CB,Poor,-6.5239299312203896,Defense,Secondary
+Ed Reed,FS,Elite,1.0013926499032884,Defense,Secondary
+Average SS,SS,Average,0.6451063829787234,Defense,Secondary
+Justin Tucker,K,Elite,-0.1401740812379112,Special Teams,Specialist
+Average K,K,Average,-0.22473887814313362,Special Teams,Specialist
+Backup K,K,Poor,-0.9868665377176017,Special Teams,Specialist
+Johnny Hekker,P,Elite,0.9697122625858801,Special Teams,Specialist
+Average P,P,Average,0.16735014124409933,Special Teams,Specialist
